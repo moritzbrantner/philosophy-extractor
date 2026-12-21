@@ -1,7 +1,7 @@
 use crate::model::{ClaimKind, Metadata, PropositionCandidate, RelationCandidate, RelationKind};
 use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet, HashMap};
-use text_embeddings::{HashedTextEmbedder, TextEmbeddingConfig};
+use text_embeddings::{TextEmbeddingConfig, testing::HashedFixtureEmbedder};
 use text_retrieval::{HybridConfig, IngestionOptions, RetrievalIndex, SearchDocument, SearchQuery};
 
 pub fn infer_relations(candidates: &[PropositionCandidate]) -> Vec<RelationCandidate> {
@@ -78,7 +78,7 @@ pub fn rerank_relations_with_text_retrieval(
     if candidates.len() < 2 || relations.is_empty() {
         return relations;
     }
-    let Ok(embedder) = HashedTextEmbedder::new(
+    let Ok(embedder) = HashedFixtureEmbedder::new(
         TextEmbeddingConfig {
             dimensions: 128,
             use_idf: false,

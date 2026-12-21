@@ -6,7 +6,7 @@ use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 use std::path::PathBuf;
-use text_embeddings::{HashedTextEmbedder, TextEmbeddingConfig};
+use text_embeddings::{TextEmbeddingConfig, testing::HashedFixtureEmbedder};
 use text_linguistics::{
     EntityRecognitionOptions, EntityType, LinguisticAnalysisOptions, NamedEntity, TextNlpConfig,
     TextNlpPipeline,
@@ -115,13 +115,13 @@ impl EmbeddingProvider for DeterministicEmbeddingProvider {
 pub struct RustPackagesEmbeddingProvider {
     model: String,
     dimensions: usize,
-    embedder: HashedTextEmbedder,
+    embedder: HashedFixtureEmbedder,
 }
 
 impl RustPackagesEmbeddingProvider {
     pub fn new(model: impl Into<String>, dimensions: usize) -> Result<Self, ProviderError> {
         let dimensions = dimensions.max(1);
-        let embedder = HashedTextEmbedder::new(
+        let embedder = HashedFixtureEmbedder::new(
             TextEmbeddingConfig {
                 dimensions,
                 use_idf: false,
@@ -242,7 +242,7 @@ impl NerProvider for TextLinguisticsNerProvider {
     }
 
     fn extract_entities(&self, passages: &[Passage]) -> Result<Vec<TermCandidate>, ProviderError> {
-        let mut options = LinguisticAnalysisOptions::heuristic();
+        let mut options = LinguisticAnalysisOptions::without_models();
         options.entity_recognition = EntityRecognitionOptions::local_model();
         options.entity_recognition.bundle_dir = self.model_bundle_dir.clone();
         options.entity_recognition.auto_download = self.auto_download;
@@ -529,8 +529,6 @@ mod tests {
                 span: TextSpan {
                     byte_start: 0,
                     byte_end: 8,
-                    char_start: 0,
-                    char_end: 8,
                 },
             },
             normalized: "Socrates".to_string(),
