@@ -1127,7 +1127,7 @@ checksum = "68354c5c6bd36d73ff3feceb05efa59b6acb7626617f4962be322a825e61f79a"
 [[package]]
 name = "moenarch-corpus-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/moenarch-foundation?rev=c69c92428eb71ebcb173ba0b58fb148f13c10c04#c69c92428eb71ebcb173ba0b58fb148f13c10c04"
+source = "git+https://github.com/moritzbrantner/moenarch-foundation?rev=e05bacfb48d1571bb6effbaaa10a47e334d69909#e05bacfb48d1571bb6effbaaa10a47e334d69909"
 dependencies = [
  "serde",
  "sha2",
@@ -1223,7 +1223,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-core"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "moenarch-media-core",
  "moenarch-runtime-core",
@@ -1237,7 +1237,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-embeddings"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "moenarch-math-sparse-data",
  "moenarch-runtime-core",
@@ -1253,7 +1253,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-index"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "moenarch-runtime-core",
  "moenarch-text-core",
@@ -1268,7 +1268,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-lexical"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "moenarch-math-sparse-data",
  "moenarch-runtime-core",
@@ -1280,7 +1280,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-linguistics"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "candle-core",
  "candle-nn",
@@ -1298,7 +1298,7 @@ dependencies = [
 [[package]]
 name = "moenarch-text-retrieval"
 version = "0.1.1"
-source = "git+https://github.com/moritzbrantner/nlp-stack?rev=a2b65613bc7e65c44320f9c17c94da060c8b9966#a2b65613bc7e65c44320f9c17c94da060c8b9966"
+source = "git+https://github.com/moritzbrantner/nlp-stack?rev=0d85137f7d4f1e5c37746759e9c90b0f446cfbf2#0d85137f7d4f1e5c37746759e9c90b0f446cfbf2"
 dependencies = [
  "moenarch-runtime-core",
  "moenarch-text-core",

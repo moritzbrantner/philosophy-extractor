@@ -8,7 +8,7 @@ COPY packages ./packages
 
 RUN cargo build --release -p philosophy-extractor-api
 
-FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 
 RUN groupadd --system app \
     && useradd --system --gid app --uid 10001 --home-dir /nonexistent --no-create-home app
